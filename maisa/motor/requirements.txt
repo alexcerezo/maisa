@@ -7,7 +7,7 @@
 # sin contenedor. Si aparece un PDF nuevo, se cae al contenedor `ocr-api` del
 # puerto 8866 y se rellena la cache.
 openpyxl==3.1.5      # Excel de control (14 hojas, incluidas las rotas)
-pypdf==6.19.0        # capa de texto de los PDF + metadatos (/Keywords, /Subject)
+pypdf==7.2.0        # capa de texto de los PDF + metadatos (/Keywords, /Subject)
 requests==2.34.2     # ERP 2009 y servicio de vision
 fpdf2==2.8.8         # albertitos_plan.md -> albertitos_plan.pdf
 Markdown==3.10.3     # idem
